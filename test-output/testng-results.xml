@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-20T19:36:08 IST" name="Master" finished-at="2026-02-20T19:36:19 IST" duration-ms="10345">
+    <groups>
+      <group name="smoke">
+        <method signature="TC01_AccRegister.validateTC01()[pri:0, instance:testCases.TC01_AccRegister@470a696f]" name="validateTC01" class="testCases.TC01_AccRegister"/>
+      </group> <!-- smoke -->
+      <group name="sanity">
+        <method signature="TC01_AccRegister2.validateTC02()[pri:0, instance:testCases.TC01_AccRegister2@768ccdc5]" name="validateTC02" class="testCases.TC01_AccRegister2"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2026-02-20T19:36:08 IST" name="Test" finished-at="2026-02-20T19:36:19 IST" duration-ms="10345">
+      <class name="testCases.TC01_AccRegister2">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.TC01_AccRegister2@768ccdc5]" started-at="2026-02-20T19:36:14 IST" name="setup" finished-at="2026-02-20T19:36:17 IST" duration-ms="3136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validateTC02()[pri:0, instance:testCases.TC01_AccRegister2@768ccdc5]" started-at="2026-02-20T19:36:17 IST" name="validateTC02" finished-at="2026-02-20T19:36:18 IST" duration-ms="1218" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateTC02 -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC01_AccRegister2@768ccdc5]" started-at="2026-02-20T19:36:18 IST" name="teardown" finished-at="2026-02-20T19:36:19 IST" duration-ms="206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC01_AccRegister2 -->
+      <class name="testCases.TC01_AccRegister">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.TC01_AccRegister@470a696f]" started-at="2026-02-20T19:36:09 IST" name="setup" finished-at="2026-02-20T19:36:13 IST" duration-ms="3948" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validateTC01()[pri:0, instance:testCases.TC01_AccRegister@470a696f]" started-at="2026-02-20T19:36:13 IST" name="validateTC01" finished-at="2026-02-20T19:36:14 IST" duration-ms="1207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateTC01 -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC01_AccRegister@470a696f]" started-at="2026-02-20T19:36:14 IST" name="teardown" finished-at="2026-02-20T19:36:14 IST" duration-ms="241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC01_AccRegister -->
+    </test> <!-- Test -->
+  </suite> <!-- Master -->
+</testng-results>
