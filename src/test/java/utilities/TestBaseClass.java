@@ -18,6 +18,8 @@ import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Parameters;
 
+import com.github.javafaker.Faker;
+
 public class TestBaseClass {
 
 	public Logger logger;
@@ -67,5 +69,14 @@ public class TestBaseClass {
 
 		String random = generator.generate(10);
 		return random;
+	}
+	
+	public String faker() {
+		// TODO Auto-generated method stub
+          Faker faker = new Faker();
+          
+          String firstName = faker.name().firstName();
+      
+          return firstName;
 	}
 }

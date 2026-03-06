@@ -245,3 +245,14 @@
 18:02:46.085 [main] INFO  testCases.TC01_AccRegister2 - setted city
 18:02:46.899 [main] INFO  testCases.TC01_AccRegister2 - confirmed password
 18:02:46.899 [main] INFO  testCases.TC01_AccRegister2 - *********Test Completed******
+22:41:40.793 [main] INFO  testCases.TC01_AccRegister - ******Test Started
+22:41:41.108 [main] INFO  testCases.TC01_AccRegister - setted first name
+22:41:41.353 [main] INFO  testCases.TC01_AccRegister - setted city
+22:41:41.791 [main] INFO  testCases.TC01_AccRegister - confirmed password
+22:41:41.791 [main] INFO  testCases.TC01_AccRegister - *********Test Completed******
+08:28:54.427 [main] INFO  testCases.TC01_AccRegister - ******Test Started
+08:29:08.015 [main] INFO  testCases.TC01_AccRegister2 - ******Test Started
+08:32:45.842 [main] INFO  testCases.TC01_AccRegister - ******Test Started
+08:32:53.684 [main] INFO  testCases.TC01_AccRegister - ******Test Started
+08:33:03.953 [main] INFO  testCases.TC01_AccRegister - ******Test Started
+08:33:12.722 [main] INFO  testCases.TC01_AccRegister - ******Test Started
